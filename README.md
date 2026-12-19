@@ -1,24 +1,19 @@
-<p align="center">
-  <img src="./assets/header.png" alt="Mnilax — AI skills, tools and applications for AI agents. Now building Jevland." width="100%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header.svg" width="100%" alt="Mnilax · Games and AI tools">
+</picture>
 
-# hey, i'm mnilax.
+### What I’m building
 
-Currently building AI skills, tools, and applications for AI and AI agents.
+**[AEGIS](https://aegis.mnimiy.com/)** · A flight sandbox with rocket boots and a destructible city.
 
-## current work
+**[uncaged](https://github.com/Mnilax/uncaged)** · A local AI launcher that matches models to your hardware.
 
-### [Jevland](https://jevland.mnimiy.com/) — an independent index of the Jev ecosystem
+**Doomsday** · A single-player action game in development. [Play Doom vs Thor](https://doom-vs-thor.mnimiy.com/).
 
-A place to explore projects, tools, and experiments around Jev.
+**[OpenRows](https://openrows.mnimiy.com/)** · A searchable index of AI and quantitative finance resources.
 
-Alongside Jevland, I'm working on skills and small applications that make AI agents easier to use and understand.
+**[Setlist](https://setlist.mnimiy.com/)** · Ready-made recurring tasks for Claude Duet.
 
-## toolbox
+I write about games and AI on [X](https://x.com/Mnilax).
 
-`Python` · `JavaScript` · `TypeScript` · `Node.js`<br>
-`Cloudflare Workers` · `Telegram Bot API` · `MCP` · `GitHub Actions`
-
-I like tools that are small enough to understand, useful enough to keep open, and honest about what they don't know.
-
-[@mnilax](https://x.com/mnilax) · [Jevland](https://jevland.mnimiy.com/)
