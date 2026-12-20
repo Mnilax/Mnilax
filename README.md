@@ -3,15 +3,9 @@
   <img src="assets/header.svg" width="100%" alt="Mnilax · Games and AI tools">
 </picture>
 
-I make 3D models and build browser games. I also build tools and skills that automate AI workflows and help agents use fewer tokens.
+I build AI tools and create 3D models. My tools and skills automate workflows and help AI agents use fewer tokens. I also make games.
 
-[Play AEGIS](https://aegis.mnimiy.com/) · [Run AI locally](https://github.com/Mnilax/uncaged) · [Open source](#open-source) · [Follow me on X](https://x.com/Mnilax)
-
-## Games & 3D
-
-- **[AEGIS](https://github.com/Mnilax/aegis)** — Fly through a destructible city in rocket boots. Built with Three.js and WebGL.
-- **[Doom vs Thor](https://doom-vs-thor.mnimiy.com/)** — A single-player 3D mission in the browser. I’m also working on **Doomsday**.
-- **[PokéTide](https://github.com/Mnilax/poketide)** — An open-source auto-battler built with vanilla JavaScript.
+[Run AI locally](https://github.com/Mnilax/uncaged) · [Play AEGIS](https://aegis.mnimiy.com/) · [Open source](#open-source) · [Follow me on X](https://x.com/Mnilax)
 
 ## AI tools & skills
 
@@ -19,6 +13,12 @@ I make 3D models and build browser games. I also build tools and skills that aut
 - **[PulsePill](https://github.com/Mnilax/PulsePill)** shows active T3 Code threads and PC vitals in a compact Windows overlay.
 - **[Infographic Skill](https://github.com/Mnilax/infographic-skill)** turns a JSON spec into editable SVG and high-resolution PNG graphics in Claude.
 - **[Setlist](https://setlist.mnimiy.com/)** provides recurring tasks for Claude Duet. **[OpenRows](https://openrows.mnimiy.com/)** indexes AI and quantitative finance resources.
+
+## 3D & games
+
+- **[AEGIS](https://github.com/Mnilax/aegis)** — Fly through a destructible city in rocket boots. Built with Three.js and WebGL.
+- **[Doom vs Thor](https://doom-vs-thor.mnimiy.com/)** — A single-player 3D mission. I’m also working on **Doomsday**.
+- **[PokéTide](https://github.com/Mnilax/poketide)** — An open-source auto-battler built with vanilla JavaScript.
 
 ## Open source
 
