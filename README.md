@@ -24,7 +24,7 @@ I build AI tools and create 3D models. My tools and skills automate workflows an
 
 | Project | My merged contributions |
 | --- | --- |
-| [T3 Code](https://github.com/pingdotgg/t3code) | Fixed EPUB chapter loading for [literal percent signs](https://github.com/pingdotgg/t3code/pull/61329) and [extra whitespace](https://github.com/pingdotgg/t3code/pull/60496). |
+| [T3 Code](https://github.com/pingdotgg/t3code) | Restored [fallback chapters when files are missing](https://github.com/pingdotgg/t3code/pull/61531) and fixed EPUB paths with [literal percent signs](https://github.com/pingdotgg/t3code/pull/61329) or [extra whitespace](https://github.com/pingdotgg/t3code/pull/60496). |
 | [RAGFlow](https://github.com/infiniflow/ragflow) | Preserved [external wiki links](https://github.com/infiniflow/ragflow/pull/20517) and [special JSON keys](https://github.com/infiniflow/ragflow/pull/20686), fixed [EPUB handling](https://github.com/infiniflow/ragflow/pull/20687) and [documentation links](https://github.com/infiniflow/ragflow/pull/19633). |
 | [GitHub · Awesome Copilot](https://github.com/github/awesome-copilot) | Added a [Protobuf and gRPC API review skill](https://github.com/github/awesome-copilot/pull/3085) and fixed [YAML generation for new skills](https://github.com/github/awesome-copilot/pull/4339). |
 | [VoltAgent · Claude Code Skills](https://github.com/VoltAgent/claude-code-skills) | [Removed duplicate entries](https://github.com/VoltAgent/claude-code-skills/pull/1049) from the community skills directory. |
