@@ -22,14 +22,14 @@ I build AI tools and create 3D models. My tools and skills automate workflows an
 
 ## Open source
 
-| Project | My merged contributions |
-| --- | --- |
-| [T3 Code](https://github.com/pingdotgg/t3code) | Restored [fallback chapters when files are missing](https://github.com/pingdotgg/t3code/pull/61531) and fixed EPUB paths with [literal percent signs](https://github.com/pingdotgg/t3code/pull/61329) or [extra whitespace](https://github.com/pingdotgg/t3code/pull/60496). |
-| [RAGFlow](https://github.com/infiniflow/ragflow) | Preserved [external wiki links](https://github.com/infiniflow/ragflow/pull/20517) and [special JSON keys](https://github.com/infiniflow/ragflow/pull/20686), fixed [EPUB handling](https://github.com/infiniflow/ragflow/pull/20687) and [documentation links](https://github.com/infiniflow/ragflow/pull/19633). |
-| [GitHub · Awesome Copilot](https://github.com/github/awesome-copilot) | Added a [Protobuf and gRPC API review skill](https://github.com/github/awesome-copilot/pull/3085) and fixed [YAML generation for new skills](https://github.com/github/awesome-copilot/pull/4339). |
-| [VoltAgent · Claude Code Skills](https://github.com/VoltAgent/claude-code-skills) | [Removed duplicate entries](https://github.com/VoltAgent/claude-code-skills/pull/1049) from the community skills directory. |
-| [TealTiger](https://github.com/agentguard-ai/tealtiger) | Fixed [MCP model filtering by provider](https://github.com/agentguard-ai/tealtiger/pull/547). |
-| [Composio](https://github.com/ComposioHQ/composio) | Repaired the [auto-upload guide link](https://github.com/ComposioHQ/composio/pull/4466). |
+| Project | What I contributed | Merged PRs |
+| --- | --- | --- |
+| [T3 Code](https://github.com/pingdotgg/t3code) | Fixed EPUB chapter loading, RTF table layout, and text extraction from spreadsheets, documents, and notebooks. | [#63254](https://github.com/pingdotgg/t3code/pull/63254) · [#63253](https://github.com/pingdotgg/t3code/pull/63253) · [#62569](https://github.com/pingdotgg/t3code/pull/62569) · [#62479](https://github.com/pingdotgg/t3code/pull/62479) · [#62477](https://github.com/pingdotgg/t3code/pull/62477) · [#62332](https://github.com/pingdotgg/t3code/pull/62332) · [#62329](https://github.com/pingdotgg/t3code/pull/62329) · [#62322](https://github.com/pingdotgg/t3code/pull/62322) · [#62119](https://github.com/pingdotgg/t3code/pull/62119) · [#62118](https://github.com/pingdotgg/t3code/pull/62118) · [#61531](https://github.com/pingdotgg/t3code/pull/61531) · [#61329](https://github.com/pingdotgg/t3code/pull/61329) · [#60496](https://github.com/pingdotgg/t3code/pull/60496) |
+| [RAGFlow](https://github.com/infiniflow/ragflow) | Preserved external wiki links and special JSON keys, fixed EPUB handling and documentation links. | [#20687](https://github.com/infiniflow/ragflow/pull/20687) · [#20686](https://github.com/infiniflow/ragflow/pull/20686) · [#20517](https://github.com/infiniflow/ragflow/pull/20517) · [#19633](https://github.com/infiniflow/ragflow/pull/19633) |
+| [GitHub · Awesome Copilot](https://github.com/github/awesome-copilot) | Added a Protobuf and gRPC API review skill and fixed YAML generation for new skills. | [#4339](https://github.com/github/awesome-copilot/pull/4339) · [#3085](https://github.com/github/awesome-copilot/pull/3085) |
+| [VoltAgent · Claude Code Skills](https://github.com/VoltAgent/claude-code-skills) | Removed duplicate entries from the community skills directory. | [#1049](https://github.com/VoltAgent/claude-code-skills/pull/1049) |
+| [TealTiger](https://github.com/agentguard-ai/tealtiger) | Fixed MCP model filtering by provider. | [#547](https://github.com/agentguard-ai/tealtiger/pull/547) |
+| [Composio](https://github.com/ComposioHQ/composio) | Repaired the auto-upload guide link. | [#4466](https://github.com/ComposioHQ/composio/pull/4466) |
 
 [All merged pull requests in other repositories ↗](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AMnilax+-user%3AMnilax+is%3Apublic)
 
