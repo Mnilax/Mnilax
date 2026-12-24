@@ -28,7 +28,6 @@ I build AI tools and create 3D models. My tools and skills automate workflows an
 | [RAGFlow](https://github.com/infiniflow/ragflow) | Preserved external wiki links and special JSON keys, fixed EPUB handling and documentation links. | [#20687](https://github.com/infiniflow/ragflow/pull/20687) · [#20686](https://github.com/infiniflow/ragflow/pull/20686) · [#20517](https://github.com/infiniflow/ragflow/pull/20517) · [#19633](https://github.com/infiniflow/ragflow/pull/19633) |
 | [GitHub · Awesome Copilot](https://github.com/github/awesome-copilot) | Added a Protobuf and gRPC API review skill and fixed YAML generation for new skills. | [#4339](https://github.com/github/awesome-copilot/pull/4339) · [#3085](https://github.com/github/awesome-copilot/pull/3085) |
 | [VoltAgent · Claude Code Skills](https://github.com/VoltAgent/claude-code-skills) | Removed duplicate entries from the community skills directory. | [#1049](https://github.com/VoltAgent/claude-code-skills/pull/1049) |
-| [TealTiger](https://github.com/agentguard-ai/tealtiger) | Fixed MCP model filtering by provider. | [#547](https://github.com/agentguard-ai/tealtiger/pull/547) |
 | [Composio](https://github.com/ComposioHQ/composio) | Repaired the auto-upload guide link. | [#4466](https://github.com/ComposioHQ/composio/pull/4466) |
 
 [All merged pull requests in other repositories ↗](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AMnilax+-user%3AMnilax+is%3Apublic)
