@@ -5,6 +5,8 @@
 
 I build AI tools and create 3D models. My tools and skills automate workflows and help AI agents use fewer tokens. I also make games.
 
+My new project is Inkfold: mnim.app/manga
+
 [Run AI locally](https://github.com/Mnilax/uncaged) · [Play AEGIS](https://aegis.mnimiy.com/) · [Open source](#open-source) · [Follow me on X](https://x.com/Mnilax)
 
 ## AI tools & skills
