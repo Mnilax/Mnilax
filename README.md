@@ -22,9 +22,16 @@ My new project is [Inkfold](https://mnim.app/manga)
 - **[Doom vs Thor](https://doom-vs-thor.mnimiy.com/)** — A single-player 3D mission. I’m also working on **Doomsday**.
 - **[PokéTide](https://github.com/Mnilax/poketide)** — An open-source auto-battler built with vanilla JavaScript.
 
+## Release credits
+
+| Project | Channel | Releases that credit my work |
+| --- | --- | --- |
+| T3 Code | Stable | [0.1.18](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18) · Three fixes for reading EPUB chapters |
+| T3 Code | Nightly | [6833](https://github.com/pingdotgg/t3code/releases/tag/v0.1.19-nightly.20261226.6833) · [6774](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261225.6774) · [6733](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261224.6733) · [6701](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261223.6701) · [6652](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261223.6652) · [6614](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261222.6614) · [6600](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261222.6600) · [6587](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261221.6587) · [6559](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261221.6559) · [6546](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261220.6546) · [6491](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261219.6491) |
+
 ## Open source
 
-[Telegram Contributor](https://github.com/TelegramMessenger/telegram-macos/blob/loom/LEADERBOARD.md) · 10 contributions on the leaderboard · 120 points, including 85 in round one. Telegram also credits work integrated through beta, including [#3569](https://github.com/TelegramMessenger/telegram-macos/pull/3569#issuecomment-8050994832), [#4691](https://github.com/TelegramMessenger/telegram-macos/pull/4691#issuecomment-8107468412) and [#3932](https://github.com/TelegramMessenger/telegram-macos/pull/3932#issuecomment-8069533252).
+[Telegram · Regular](https://github.com/TelegramMessenger/telegram-macos/pull/4691#issuecomment-8107926072) · 158 points, including 85 in round one. Telegram also credits work integrated through beta, including [#3569](https://github.com/TelegramMessenger/telegram-macos/pull/3569#issuecomment-8050994832), [#4691](https://github.com/TelegramMessenger/telegram-macos/pull/4691#issuecomment-8107468412) and [#3932](https://github.com/TelegramMessenger/telegram-macos/pull/3932#issuecomment-8069533252).
 
 | Project | What I contributed | Accepted PRs |
 | --- | --- | --- |
