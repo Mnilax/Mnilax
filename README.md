@@ -3,24 +3,30 @@
   <img src="assets/header.svg" width="100%" alt="Mnilax · AI tools, 3D models and games">
 </picture>
 
-I build AI tools and create 3D models. My tools and skills automate workflows and help AI agents use fewer tokens. I also make games.
+I build tools for AI agents. Most of my work starts with a question I run into while coding. Can I run this model locally? Which context is worth the tokens? Can I prove that a patch actually fixes the bug?
 
-My new project is [Inkfold](https://mnim.app/manga)
+[AI projects](#ai-projects) · [Open source](#open-source) · [Release credits](#release-credits) · [3D & games](#3d--games) · [X](https://x.com/Mnilax)
 
-[Run AI locally](https://github.com/Mnilax/uncaged) · [Play AEGIS](https://aegis.mnimiy.com/) · [Open source](#open-source) · [Follow me on X](https://x.com/Mnilax)
+## [Mergecraft](https://github.com/Mnilax/mergecraft)
 
-## AI tools & skills
+**My open-source workflow for shipping a fix with a coding agent.** Give the agent a bug report. Reproduce it on the original code, run the same test against the patch, then show the reviewer what changed.
+
+| Before coding | Before opening a PR | After submitting |
+| --- | --- | --- |
+| [Repository Scout](https://github.com/Mnilax/mergecraft/blob/main/docs/scout.md) checks recent contributions and helps spot overlapping work. | [Test Comparison](https://github.com/Mnilax/mergecraft/blob/main/docs/compare.md) puts both test runs side by side. | [PR Dashboard](https://github.com/Mnilax/mergecraft/blob/main/docs/dashboard.md) shows which reviews and checks need attention. |
+
+[Install the skill](https://github.com/Mnilax/mergecraft#install) · [Browse 16 prompts](https://github.com/Mnilax/mergecraft/blob/main/skill/mergecraft/prompts.md) · Codex, Claude Code, Antigravity and T3 Code
+
+## AI projects
+
+**[AI Hall](https://aihall.app/)** · My latest AI service, currently in private preview.
+
+**[DOOMai](https://doomai.app/)** · Compare official AI offers and check whether you qualify as a student, educator, startup founder or open-source contributor.
 
 - **[uncaged](https://github.com/Mnilax/uncaged)** matches local AI models to your hardware and launches them.
 - **[PulsePill](https://github.com/Mnilax/PulsePill)** shows active T3 Code threads and PC vitals in a compact Windows overlay.
 - **[Infographic Skill](https://github.com/Mnilax/infographic-skill)** turns a JSON spec into editable SVG and high-resolution PNG graphics in Claude.
 - **[Setlist](https://setlist.mnimiy.com/)** provides recurring tasks for Claude Duet. **[OpenRows](https://openrows.mnimiy.com/)** indexes AI and quantitative finance resources.
-
-## 3D & games
-
-- **[AEGIS](https://github.com/Mnilax/aegis)** — Fly through a destructible city in rocket boots. Built with Three.js and WebGL.
-- **[Doom vs Thor](https://doom-vs-thor.mnimiy.com/)** — A single-player 3D mission. I’m also working on **Doomsday**.
-- **[PokéTide](https://github.com/Mnilax/poketide)** — An open-source auto-battler built with vanilla JavaScript.
 
 ## Release credits
 
@@ -67,3 +73,13 @@ Six more landed through `beta` — [#4769](https://github.com/TelegramMessenger/
 </details>
 
 [All merged pull requests in other repositories ↗](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AMnilax+-user%3AMnilax+is%3Apublic)
+
+## Reading
+
+[**Inkfold** for manga · **Inkbolt** for comics](https://mnim.app/) — two readers under one roof at Mnim Ink.
+
+## 3D & games
+
+- **[AEGIS](https://github.com/Mnilax/aegis)** — Fly through a destructible city in rocket boots. Built with Three.js and WebGL.
+- **[Doom vs Thor](https://doom-vs-thor.mnimiy.com/)** — A single-player 3D mission. I’m also working on **Doomsday**.
+- **[PokéTide](https://github.com/Mnilax/poketide)** — An open-source auto-battler built with vanilla JavaScript.
