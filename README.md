@@ -19,7 +19,9 @@ I build tools for AI agents. Most of my work starts with a question I run into w
 
 ## AI projects
 
-**[AI Hall](https://aihall.app/)** · My latest AI service, currently in private preview.
+**[AI Hall](https://aihall.app/)** · A free AI university. Test your skills, follow a career roadmap, and work through lectures and projects with your own AI professor.
+
+**[Grok5.fun](https://grok5.fun/)** · An independent guide to Grok 5. Watch demos, copy the prompts behind them, and follow step-by-step guides.
 
 **[DOOMai](https://doomai.app/)** · Compare official AI offers and check whether you qualify as a student, educator, startup founder or open-source contributor.
 
@@ -45,7 +47,7 @@ I build tools for AI agents. Most of my work starts with a question I run into w
 
 ## Open source
 
-**95 accepted PRs across 21 selected projects**
+**100 accepted PRs across 21 selected projects**
 
 [Telegram · Regular](https://github.com/TelegramMessenger/telegram-macos/blob/loom/LEADERBOARD.md) · **[274 points](https://github.com/TelegramMessenger/telegram-macos/pull/6066#issuecomment-8142887639)** ([85 at the close of round one](https://github.com/TelegramMessenger/telegram-macos/blob/e6a9728f4db8fea611d329110be684f5c54e765b/LEADERBOARD.md)).
 
@@ -60,14 +62,14 @@ I build tools for AI agents. Most of my work starts with a question I run into w
 | [Orca](https://github.com/stablyai/orca) | Kept UTC timestamps intact in terminal links so a click opens the right file. | [#96891](https://github.com/stablyai/orca/pull/96891) |
 | [Puppeteer](https://github.com/puppeteer/puppeteer) | Fixed browser cache listings so installed builds with hyphenated IDs such as `123.0.0-beta-2` appear with their full version. | [#16081](https://github.com/puppeteer/puppeteer/pull/16081) |
 | [pnpm](https://github.com/pnpm/pnpm) | Kept Windows checkouts from inheriting a parent workspace’s pnpm version when the checkout path differs in case. | [#19472](https://github.com/pnpm/pnpm/pull/19472) |
-| [Glances](https://github.com/nicolargo/glances) | Kept the current CSV file active if the exporter can’t write the new file’s header during rotation. | [#4053](https://github.com/nicolargo/glances/pull/4053) |
+| [Glances](https://github.com/nicolargo/glances) | Fixed IPv6 connections to InfluxDB, prevented premature CSV rotation, and kept the last valid exports when writing a CSV header or encoding a JSON snapshot failed. | **4 PRs** · [#4125](https://github.com/nicolargo/glances/pull/4125) · [#4124](https://github.com/nicolargo/glances/pull/4124) · [#4111](https://github.com/nicolargo/glances/pull/4111) · [#4053](https://github.com/nicolargo/glances/pull/4053) |
 | [NestJS](https://github.com/nestjs/nest) | Kept numeric error counts and other primitive values intact in JSON logs. | [#19142](https://github.com/nestjs/nest/pull/19142) |
 | [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | Made the dashboard refresh its session list when a chat turn finishes. | [#13793](https://github.com/zeroclaw-labs/zeroclaw/pull/13793) |
 | [Ultralytics · YOLO](https://github.com/ultralytics/ultralytics) | Fixed text exports so large tracking IDs stay distinct instead of rounding to the same value. | [#28077](https://github.com/ultralytics/ultralytics/pull/28077) |
 | [Unstructured](https://github.com/Unstructured-IO/unstructured) | Restored bullets, footnote marks and angle quotes when document text was misread as Latin-1. | [#5109](https://github.com/Unstructured-IO/unstructured/pull/5109) |
 | [Vercel · Skills](https://github.com/vercel-labs/skills) | Fixed `skills find` so moving through long results in a narrow terminal no longer leaves duplicate search prompts on screen. | [#3374](https://github.com/vercel-labs/skills/pull/3374) |
 | [RAGFlow](https://github.com/infiniflow/ragflow) | Preserved external wiki links and special JSON keys, fixed EPUB handling and documentation links. | [#20687](https://github.com/infiniflow/ragflow/pull/20687) · [#20686](https://github.com/infiniflow/ragflow/pull/20686) · [#20517](https://github.com/infiniflow/ragflow/pull/20517) · [#19633](https://github.com/infiniflow/ragflow/pull/19633) |
-| [Horizon](https://github.com/Thysrael/Horizon) | Fixed a bug that replaced a story’s zero score with another source’s score when merging duplicate links. Fixed digest direction for explicit Arabic and Hebrew scripts. Preserved Devanagari and Bengali vowel signs in history searches. | **3 PRs** · [#564](https://github.com/Thysrael/Horizon/pull/564) · [#549](https://github.com/Thysrael/Horizon/pull/549) · [#396](https://github.com/Thysrael/Horizon/pull/396) |
+| [Horizon](https://github.com/Thysrael/Horizon) | Kept archive search working with malformed links and Hebrew, Devanagari and Bengali text. Fixed Arabic and Hebrew digest direction and preserved zero scores when merging stories. | **5 PRs** · [#575](https://github.com/Thysrael/Horizon/pull/575) · [#574](https://github.com/Thysrael/Horizon/pull/574) · [#564](https://github.com/Thysrael/Horizon/pull/564) · [#549](https://github.com/Thysrael/Horizon/pull/549) · [#396](https://github.com/Thysrael/Horizon/pull/396) |
 | [Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge) | Fixed GIF export so sprite animations play the requested number of times. | [#85](https://github.com/0x0funky/agent-sprite-forge/pull/85) |
 | [GitHub · Awesome Copilot](https://github.com/github/awesome-copilot) | Added a Protobuf and gRPC API review skill and fixed YAML generation for new skills. | [#4339](https://github.com/github/awesome-copilot/pull/4339) · [#3085](https://github.com/github/awesome-copilot/pull/3085) |
 | [VoltAgent · Claude Code Skills](https://github.com/VoltAgent/claude-code-skills) | Removed duplicate entries from the community skills directory. | [#1049](https://github.com/VoltAgent/claude-code-skills/pull/1049) |
